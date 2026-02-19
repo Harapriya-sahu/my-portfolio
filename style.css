@@ -1,0 +1,167 @@
+•⁠  ⁠{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 80px;
+}
+
+.logo {
+  color: #ff6b3d;
+}
+
+.navbar a {
+  color: #625edf;
+  margin-left: 30px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #d7f275;
+}
+
+/* Hero Section */
+.hero {
+ 
+align-items: center;
+
+padding: 80px;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+}
+
+.hero-text span {
+  color: #781564;
+}
+
+.hero-text h2 {
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.hero-text h3 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 12px 28px;
+  margin-right: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.primary {
+  background: #ff6b3d;
+  border: none;
+  color: #063f20;
+}
+
+.outline {
+  background: transparent;
+  border: 1px solid #bad062;
+  color: #def380;
+}
+
+
+
+/* About */
+.about {
+  padding: 80px;
+  color: hsl(148, 76%, 34%);
+}
+
+
+
+.about p {
+  color: hsl(148, 76%, 34%);
+  max-width: 500px;
+}
+
+.stats {
+  display: flex;
+  margin-top: 40px;
+  gap: 60px;
+  color: rgb(147, 23, 105);
+}
+
+.stats h3 {
+  color: #ff6b3d;
+  font-size: 28px;
+}
+
+/* Projects */
+.projects {
+  padding: 80px;
+  text-align: center;
+  color: rgb(22, 234, 234)
+  
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  padding: 8px;
+  boarder-radius: 2px solid white;
+  font-size: 25px;
+  color: aqua;
+  text-decoration:none;
+  transition: 0.3s;
+  
+}
+.social-links a {
+  display: flex;
+  width: 45px;
+  height: 45px;
+  
+}
+.hero-img img {
+  width: 400px;
+  height: 400px;
+  object-fit: contain;      
+  border-radius: 0;
+  align-items: center;
+  display: flex;
+
+  
+}
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+  color:rgb(115, 232, 115)
+}
+
+.contact-form {
+  max-width: 400px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+
+
+
+
